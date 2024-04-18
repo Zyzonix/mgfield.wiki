@@ -1,0 +1,1 @@
+- Add feature to dis-/enable storing of all exact values from each measurement
