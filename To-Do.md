@@ -18,3 +18,18 @@ GROUP BY
   time_interval
 ORDER BY
   time_interval;`
+
+- Add live Data from WNG station, located near the measurement site to compare our data to professional sites by the GFZ. 
+ * Docs: https://intermagnet.org/new_data_download.html, https://imag-data.bgs.ac.uk/GIN_V1/hapi; Data set IDs for the INTERMAGNET HAPI server are composed of 4 parts: <iaga-code>/<publication-state>/<cadence>/<orientation> where:
+
+**iaga-code is WNG**
+publication-state is one of:
+reported for raw data from the sensor
+adjusted for data with provisional adjustments made
+quasi-def for data within 5nT of their final values
+definitive for final published data
+**best-avail** for the best available from the above data types
+cadence is one of **pt1m for minute** data or pt1s for second data
+orientation is one of:
+native for the orientation of the data as supplied by the data provider
+**xyzf for a Cartesian reference frame**
