@@ -13,7 +13,7 @@
     POW(z_value - out_value, 2)
   )) AS avg_magnetic_field_strength
 FROM
-  `mgfield.buetzfleth2`.rawmeasurements
+  mgfield.buetzfleth2.rawmeasurements
 GROUP BY
   time_interval
 ORDER BY
