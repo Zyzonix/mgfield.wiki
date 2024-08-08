@@ -1,1 +1,0 @@
-This repository is a collaborative work of OCISLY-ds and Zyzonix for measurement of the earth's magnetic field with an FLC3-70 sensor.
