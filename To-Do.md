@@ -1,11 +1,10 @@
 - Add feature to dis-/enable storing of all exact values from each measurement
 
 
-- Rewrite the whole project in C/C++ to make it more efficient
-- -> use any of the following C++ libraries:
-- - [github.com/topics/ads1115?l=c%2B%2B](https://github.com/topics/ads1115?l=c%2B%2B)
-- - [github.com/hallgrimur1471/Adafruit_ADS1X15_RPi](https://github.com/hallgrimur1471/Adafruit_ADS1X15_RPi)
-- - [github.com/wollewald/ADS1115_WE/tree/master](https://github.com/wollewald/ADS1115_WE/tree/master)
+- Rewrite the whole project in C/C++ to make it more efficient - use any of the following C++ libraries:
+> - [github.com/topics/ads1115?l=c%2B%2B](https://github.com/topics/ads1115?l=c%2B%2B)
+> - [github.com/hallgrimur1471/Adafruit_ADS1X15_RPi](https://github.com/hallgrimur1471/Adafruit_ADS1X15_RPi)
+> - [github.com/wollewald/ADS1115_WE/tree/master](https://github.com/wollewald/ADS1115_WE/tree/master)
 
 - Add OUT-Value calculation to Raspberry Pi Output:
 `SELECT
