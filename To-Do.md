@@ -5,6 +5,7 @@
 > - [github.com/topics/ads1115?l=c%2B%2B](https://github.com/topics/ads1115?l=c%2B%2B)
 > - [github.com/hallgrimur1471/Adafruit_ADS1X15_RPi](https://github.com/hallgrimur1471/Adafruit_ADS1X15_RPi)
 > - [github.com/wollewald/ADS1115_WE/tree/master](https://github.com/wollewald/ADS1115_WE/tree/master)
+> - [github.com/berndporr/rpi_ads1115](https://github.com/berndporr/rpi_ads1115)
 
 - Add OUT-Value calculation to Raspberry Pi Output:
 `SELECT
