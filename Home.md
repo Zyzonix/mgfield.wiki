@@ -4,6 +4,8 @@ Welcome to the MGFieldPy wiki!
 
 - Add feature to dis-/enable storing of all exact values from each measurement
 
+- Add sufficient monitoring of SQL Server health like memory and storage usage. (Incident 10.10.24 - VNC, VPN, SQL working on Pi but Grafana was not) 
+
 
 - Rewrite the whole project in C/C++ to make it more efficient - use any of the following C++ libraries:
 > - [github.com/topics/ads1115?l=c%2B%2B](https://github.com/topics/ads1115?l=c%2B%2B)
