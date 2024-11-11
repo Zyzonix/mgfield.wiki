@@ -6,6 +6,10 @@ Welcome to the MGFieldPy wiki!
 
 - Add sufficient monitoring of SQL Server health like memory and storage usage. (Incident 10.10.24 - VNC, VPN, SQL working on Pi but Grafana was not) 
 
+- Scrape KP-Index data from NOAA Json. 
+* adds more context to the measurement (solar activity)
+* maybe its even possible to change the colour of the graphs according to the KP Activity
+> * E.g. change absolute values from green to red after treshold is reached. 
 
 - Rewrite the whole project in C/C++ to make it more efficient - use any of the following C++ libraries:
 > - [github.com/topics/ads1115?l=c%2B%2B](https://github.com/topics/ads1115?l=c%2B%2B)
